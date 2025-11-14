@@ -1,19 +1,38 @@
-<header class="header">
-  <div class="container">
+<header>
+  <div class="header-container">
+    <picture>
+      <source
+        media="(min-width: 1440px)"
+        srcset="/img/logo-desc.png 1x, /img/logo-desc@2x.png 2x"
+      />
+      <source
+        media="(max-width: 767px)"
+        srcset="/img/logo.png 1x, /img/logo@2x.png 2x"
+      />
+      <img
+        class="logo-img"
+        src="/img/logo.png"
+        srcset="/img/logo@2x.png 2x"
+        alt="Sunrise in mountains"
+      />
+    </picture>
     <nav class="nav">
-      <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="{=$icon-path}"></use>
-        </svg>
-      </a>
       <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-act}" href="./page-2.html">Page 2</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-curr}" href="./page-3.html">Page 3</a>
-        </li>
+        <li><a href="#">Цифры</a></li>
+        <li><a href="#">Сделки онлайн</a></li>
+        <li><a href="#">о компании</a></li>
+        <li><a href="#">как начать</a></li>
+        <li><a href="#">тарифы</a></li>
+        <li><a href="#">отзывы</a></li>
+        <li><a href="#">FAQ</a></li>
       </ul>
     </nav>
+    <button class="btn-enter">вход</button>
+    <button class="btn-register">регистрация</button>
+    <button type="button" class="burger-btn">
+      <svg width="32" height="32" class="burger">
+        <use href="/public/symbol-defs.svg#icon-Frame"></use>
+      </svg>
+    </button>
   </div>
 </header>
