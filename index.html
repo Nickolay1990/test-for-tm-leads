@@ -4,125 +4,100 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/test-for-tm-leads/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
+    <title>Trade Blade</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@75..100,100..700&display=swap"
+      rel="stylesheet"
+    />
     <script type="module" crossorigin src="/test-for-tm-leads/index.js"></script>
-    <link rel="stylesheet" crossorigin href="/test-for-tm-leads/assets/styles-DvPDDfy5.css">
+    <link rel="stylesheet" crossorigin href="/test-for-tm-leads/assets/index-DWJ090Mv.css">
   </head>
   <body>
-    <header class="header">
-  <div class="container">
+    <header>
+  <div class="header-container">
+    <picture>
+      <source
+        media="(min-width: 1440px)"
+        srcset="/test-for-tm-leads/assets/logo-desc-BCe88L4N.png 1x, /test-for-tm-leads/assets/logo-desc@2x-Dbl9CMMt.png 2x"
+      />
+      <source
+        media="(max-width: 767px)"
+        srcset="/test-for-tm-leads/assets/logo-qfp9zZ79.png 1x, /test-for-tm-leads/assets/logo@2x-CaMffTyV.png 2x"
+      />
+      <img
+        class="logo-img"
+        src="/test-for-tm-leads/assets/logo-qfp9zZ79.png"
+        srcset="/test-for-tm-leads/assets/logo@2x-CaMffTyV.png 2x"
+        alt="Sunrise in mountains"
+      />
+    </picture>
     <nav class="nav">
-      <a class="nav-logo" href="./index.html" aria-label="Site logo">
-        <svg class="nav-logo-icon" width="100" height="30">
-          <use href="/test-for-tm-leads/assets/sprite-E8vg0sBb.svg#logo"></use>
-        </svg>
-      </a>
       <ul class="nav-list">
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-act}" href="./page-2.html">Page 2</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link {=$highlight-curr}" href="./page-3.html">Page 3</a>
-        </li>
+        <li><a href="#">Цифры</a></li>
+        <li><a href="#">Сделки онлайн</a></li>
+        <li><a href="#">о компании</a></li>
+        <li><a href="#">как начать</a></li>
+        <li><a href="#">тарифы</a></li>
+        <li><a href="#">отзывы</a></li>
+        <li><a href="#">FAQ</a></li>
       </ul>
     </nav>
+    <button class="btn-enter">вход</button>
+    <button class="btn-register">регистрация</button>
+    <button type="button" class="burger-btn">
+      <svg width="32" height="32" class="burger">
+        <use href="/test-for-tm-leads/assets/symbol-defs-DkhpuYMG.svg#icon-Frame"></use>
+      </svg>
+    </button>
   </div>
 </header>
 
 
     <main>
-      <!-- Loads the specified .html file -->
-      <section class="vite-promo">
-  <div class="container">
-    <div class="vite-promo-thumb">
-      <a
-        class="vite-promo-link"
-        href="https://vitejs.dev/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Link to Vite official website"
-        title="Vite.js  build tool"
-      >
-        <!-- Path to images as from index.html file -->
-        <img
-          class="pic"
-          src="/test-for-tm-leads/assets/vite-logo-9o_aqrTe.png"
-          alt="Vite logo"
-          width="640"
-          height="640"
-        />
-      </a>
+      <section class="hero">
+  <div class="heroContainer">
+    <div class="wrapper">
+      <div class="card ghost">
+        <div class="pair">ETH/USDT</div>
+        <div class="type">Short</div>
+        <div class="percent">+141%</div>
+      </div>
+
+      <div class="card active">
+        <div class="pair-active">ETH/USDT</div>
+        <div class="type-active">Short</div>
+        <div class="percent-active">+116%</div>
+      </div>
+
+      <div class="line"></div>
+      <div class="line-top"></div>
     </div>
-    <h1 class="main-title">
-      <span class="main-title-gradient">Vite</span>
-      Template by
-      <a
-        class="main-title-link"
-        href="https://github.com/goitacademy/vanilla-app-template"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT
-      </a>
-    </h1>
+
+    <div class="hero-title-wrapper">
+      <h1 class="hero-title">моментально Копируй сделки профи трейдеров</h1>
+      <p class="hero-text">
+        Начни копировать сделки с успешной командой профессиональных трейдеров в
+        автоматическом режиме.
+      </p>
+      <div class="input-wrapper">
+        <input type="email" placeholder="Ваш e–mail" class="hero-input" />
+        <button type="button" class="input-btn">начать</button>
+      </div>
+      <p class="hero-bottom-text">5 дней бесплатного пользования</p>
+    </div>
   </div>
 </section>
 
-      <article class="badges">
-  <div class="container">
-    <ul class="badges-list">
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/vite-plugin-html-inject"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          HTML Inject
-        </a>
-      </li>
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/vite-plugin-full-reload"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Full Reload
-        </a>
-      </li>
-      <li class="badges-item">
-        <a
-          class="badges-link"
-          href="https://www.npmjs.com/package/postcss-sort-media-queries"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Sort Media Queries
-        </a>
-      </li>
-    </ul>
-  </div>
-</article>
-
     </main>
-
-    <footer class="footer">
-  <div class="container">
-    <p class="footer-desc">
-      Made with ✨ by
-      <a
-        class="footer-link"
-        href="https://goit.global/ua/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GoIT team
-      </a>
-    </p>
-  </div>
-</footer>
-
 
   </body>
 </html>
